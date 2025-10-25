@@ -1,0 +1,16 @@
+{
+  "routes": [
+    {
+      "route": "/assets/*",
+      "serve": "/assets"
+    },
+    {
+      "route": "/demo.html",
+      "serve": "/demo.html"
+    },
+    {
+      "route": "/*",
+      "rewrite": "/index.html"
+    }
+  ]
+}

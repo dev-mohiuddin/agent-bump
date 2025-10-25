@@ -1,0 +1,45 @@
+
+.editor {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Align to top */
+    min-height: 100vh;
+}
+
+
+/* Wrapper for our editor to give it a nice card-like appearance */
+.editor-wrapper {
+    width: 100%;
+    max-width: 900px;
+    background-color: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden; /* Important for border-radius on toolbar */
+}
+
+/* Style the toolbar */
+.ql-toolbar.ql-snow {
+    border: none;
+    border-bottom: 1px solid #d1d5db;
+    background-color: #f9fafb;
+    padding: 8px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+/* Style the editor container */
+.ql-container.ql-snow {
+    border: none;
+    font-size: 16px;
+    height: auto; /* Let the inner div control the height */
+}
+
+.ql-editor {
+    min-height: 500px; /* Set a minimum height for the editing area */
+    padding: 16px;
+}
+
+/* Set a max-width for images to prevent them from breaking the layout */
+.ql-editor img {
+    max-width: 100%;
+}

@@ -1,0 +1,117 @@
+/* editor-theme.css */
+
+/* Light Styles */
+.light .ql-container {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.light .ql-toolbar {
+  background-color: #f9f9f9;
+  border: 1px solid #ccc;
+}
+
+.light .ql-toolbar button {
+  color: #000000;
+  border: 1px solid #ccc;
+}
+
+.light .ql-toolbar button:hover,
+.light .ql-toolbar button.ql-active {
+  background-color: #e0e0e0;
+}
+
+.light .ql-editor {
+  background-color: #ffffff;
+  color: #000000;
+  border: 1px solid #ccc;
+}
+
+.light .ql-editor a {
+  color: #1e90ff;
+}
+
+.light .ql-editor img {
+  border: 1px solid #ccc;
+}
+
+.light .ql-container::-webkit-scrollbar {
+  width: 12px;
+}
+
+.light .ql-container::-webkit-scrollbar-track {
+  background: #f0f0f0;
+}
+
+.light .ql-container::-webkit-scrollbar-thumb {
+  background-color: #ccc;
+  border-radius: 10px;
+  border: 3px solid #ffffff;
+}
+
+.light .ql-editor.ql-blank::before {
+  color: #aaa;
+}
+
+.light .ql-editor * {
+  caret-color: #000000;
+  background-color: #ffffff;
+}
+
+/* Dark Styles */
+.dark .ql-container {
+  /* background-color: #2c2c2c; */
+  background-color: #dd1818;
+  color: #f0f0f0;
+}
+
+.dark .ql-toolbar {
+  background-color: #1f1f1f;
+  border: 1px solid #444;
+}
+
+.dark .ql-toolbar button {
+  color: #f0f0f0;
+  border: 1px solid #444;
+}
+
+.dark .ql-toolbar button:hover,
+.dark .ql-toolbar button.ql-active {
+  background-color: #444;
+}
+
+.dark .ql-editor {
+  background-color: #2c2c2c;
+  color: #bbbbbb;
+  border: 1px solid #444;
+}
+
+.dark .ql-editor a {
+  color: #1e90ff;
+}
+
+.dark .ql-editor img {
+  border: 1px solid #444;
+}
+
+.dark .ql-container::-webkit-scrollbar {
+  width: 8px;
+}
+
+.dark .ql-container::-webkit-scrollbar-track {
+  background: #1f1f1f;
+}
+
+.dark .ql-container::-webkit-scrollbar-thumb {
+  background-color: #444;
+  border-radius: 10px;
+  border: 3px solid #2c2c2c;
+}
+
+.dark .ql-editor.ql-blank::before {
+  color: #888;
+}
+
+.dark .ql-editor * {
+  caret-color: #f0f0f0;
+}

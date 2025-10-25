@@ -1,0 +1,65 @@
+/* src/App.css */
+
+
+.App {
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+header {
+  text-align: center;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  color: #2c3e50;
+  margin: 0;
+}
+
+.editor-container {
+  margin-bottom: 2rem;
+}
+
+.save-button {
+  display: block;
+  width: 150px;
+  margin: 20px auto 0 auto;
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+  background-color: #3498db;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.save-button:hover {
+  background-color: #2980b9;
+}
+
+.preview-section {
+  margin-top: 3rem;
+  border-top: 1px solid #e0e0e0;
+  padding-top: 2rem;
+}
+
+.preview-section h2 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 1.5rem;
+}
+
+/* Ensure the preview area has a border and looks like a document */
+.preview-section .ql-snow {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  min-height: 100px;
+}
